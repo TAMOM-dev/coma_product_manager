@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1014763598429",
+    "project_id": "coma-product-manager",
+    "storage_bucket": "coma-product-manager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014763598429:android:ffe072bd82c00772c1d3b4",
+        "android_client_info": {
+          "package_name": "com.example.coma_product_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO4F-Zw4NdGz-tmZd9dtEhvJsP4UQSalE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014763598429:android:35ee045de5e00362c1d3b4",
+        "android_client_info": {
+          "package_name": "dev.tamom.coma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO4F-Zw4NdGz-tmZd9dtEhvJsP4UQSalE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
